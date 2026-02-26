@@ -8,6 +8,6 @@
     "author": "David Ferrara",
     "license": "ISC",
     "dependencies": {
-        "jasmine": "^3.4.0"
+        "jasmine": "^3.6.1"
     }
 }
